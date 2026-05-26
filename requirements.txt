@@ -1,6 +1,9 @@
-streamlit 
-selenium 
-webdriver-manager 
-beautifulsoup4 
-lxml 
+streamlit
+selenium
+webdriver-manager
+beautifulsoup4
+lxml
 pandas
+python-dotenv
+plotly
+openpyxl

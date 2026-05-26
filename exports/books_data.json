@@ -1,212 +1,182 @@
 [
     {
-        "title":"Hide Away (Eve Duncan #20)",
-        "category":"Mystery",
-        "price":11.84,
-        "rating":"One",
-        "stock":"In stock (12 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/b2\/c5\/b2c501b848bccd9cc375771f53c0fb6e.jpg",
-        "local_image_path":"images\/Hide Away (Eve Duncan #20).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/hide-away-eve-duncan-20_620\/index.html"
-    },
-    {
-        "title":"The Past Never Ends",
-        "category":"Mystery",
-        "price":56.5,
-        "rating":"Four",
-        "stock":"In stock (16 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/9d\/f2\/9df248dcefeaba9eeb519a59b248f72c.jpg",
-        "local_image_path":"images\/The Past Never Ends.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-past-never-ends_942\/index.html"
-    },
-    {
-        "title":"In a Dark, Dark Wood",
-        "category":"Mystery",
-        "price":19.63,
-        "rating":"One",
-        "stock":"In stock (18 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/95\/84\/95840dfd67c020067c99d70451147e20.jpg",
-        "local_image_path":"images\/In a Dark, Dark Wood.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/in-a-dark-dark-wood_963\/index.html"
-    },
-    {
-        "title":"Murder at the 42nd Street Library (Raymond Ambler #1)",
-        "category":"Mystery",
-        "price":54.36,
-        "rating":"Four",
-        "stock":"In stock (12 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/19\/74\/19748437aac103dbdeb1918062728726.jpg",
-        "local_image_path":"images\/Murder at the 42nd Street Library (Raymond Ambler #1).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/murder-at-the-42nd-street-library-raymond-ambler-1_624\/index.html"
-    },
-    {
-        "title":"A Study in Scarlet (Sherlock Holmes #1)",
-        "category":"Mystery",
-        "price":16.73,
-        "rating":"Two",
-        "stock":"In stock (14 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/27\/40\/274003f2720f82844873945b87af6c19.jpg",
-        "local_image_path":"images\/A Study in Scarlet (Sherlock Holmes #1).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/a-study-in-scarlet-sherlock-holmes-1_656\/index.html"
-    },
-    {
-        "title":"A Time of Torment (Charlie Parker #14)",
-        "category":"Mystery",
-        "price":48.35,
+        "title":"1,000 Places to See Before You Die",
+        "category":"Travel",
+        "price":26.08,
         "rating":"Five",
-        "stock":"In stock (14 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/f1\/37\/f137a410ed7d6fcfce17d081caf97915.jpg",
-        "local_image_path":"images\/A Time of Torment (Charlie Parker #14).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/a-time-of-torment-charlie-parker-14_657\/index.html"
+        "stock":"In stock (1 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/9e\/10\/9e106f81f65b293e488718a4f54a6a3f.jpg",
+        "local_image_path":"images\/1,000 Places to See Before You Die.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/1000-places-to-see-before-you-die_1\/index.html"
     },
     {
-        "title":"Boar Island (Anna Pigeon #19)",
-        "category":"Mystery",
-        "price":59.48,
+        "title":"Neither Here nor There: Travels in Europe",
+        "category":"Travel",
+        "price":38.95,
         "rating":"Three",
-        "stock":"In stock (12 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/91\/8c\/918c2c95ae90495cdb0371a22b726d82.jpg",
-        "local_image_path":"images\/Boar Island (Anna Pigeon #19).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/boar-island-anna-pigeon-19_613\/index.html"
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/c9\/9a\/c99a7a05537cd842eb4db83d537e3a4d.jpg",
+        "local_image_path":"images\/Neither Here nor There_ Travels in Europe.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/neither-here-nor-there-travels-in-europe_198\/index.html"
     },
     {
-        "title":"Sharp Objects",
-        "category":"Mystery",
-        "price":47.82,
-        "rating":"Four",
-        "stock":"In stock (20 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/c0\/59\/c05972805aa7201171b8fc71a5b00292.jpg",
-        "local_image_path":"images\/Sharp Objects.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/sharp-objects_997\/index.html"
-    },
-    {
-        "title":"A Murder in Time",
-        "category":"Mystery",
-        "price":16.64,
-        "rating":"One",
-        "stock":"In stock (16 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/cc\/bd\/ccbd7a62caefd5a3a2e04dd7c2ff48fe.jpg",
-        "local_image_path":"images\/A Murder in Time.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/a-murder-in-time_877\/index.html"
-    },
-    {
-        "title":"The Widow",
-        "category":"Mystery",
-        "price":27.26,
-        "rating":"Two",
-        "stock":"In stock (11 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/e4\/37\/e43737572b04c7ad28b35f3da29eb8dd.jpg",
-        "local_image_path":"images\/The Widow.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-widow_609\/index.html"
-    },
-    {
-        "title":"Delivering the Truth (Quaker Midwife Mystery #1)",
-        "category":"Mystery",
-        "price":20.89,
-        "rating":"Four",
-        "stock":"In stock (7 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/5c\/8a\/5c8acde540a88aed464ab5c52bafcd83.jpg",
-        "local_image_path":"images\/Delivering the Truth (Quaker Midwife Mystery #1).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/delivering-the-truth-quaker-midwife-mystery-1_464\/index.html"
-    },
-    {
-        "title":"Most Wanted",
-        "category":"Mystery",
-        "price":35.28,
-        "rating":"Three",
-        "stock":"In stock (12 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/fa\/b5\/fab5e650b19b76c5f5d1ce3a626376b1.jpg",
-        "local_image_path":"images\/Most Wanted.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/most-wanted_623\/index.html"
-    },
-    {
-        "title":"Playing with Fire",
-        "category":"Mystery",
-        "price":13.71,
-        "rating":"Three",
-        "stock":"In stock (11 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/09\/02\/0902666ade8ab8183363e53c108e5069.jpg",
-        "local_image_path":"images\/Playing with Fire.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/playing-with-fire_602\/index.html"
-    },
-    {
-        "title":"What Happened on Beale Street (Secrets of the South Mysteries #2)",
-        "category":"Mystery",
-        "price":25.37,
-        "rating":"Five",
-        "stock":"In stock (7 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/2c\/68\/2c6857eb1c10995c8b9e77a1804f68cd.jpg",
-        "local_image_path":"images\/What Happened on Beale Street (Secrets of the South Mysteries #2).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/what-happened-on-beale-street-secrets-of-the-south-mysteries-2_506\/index.html"
-    },
-    {
-        "title":"The Last Mile (Amos Decker #2)",
-        "category":"Mystery",
-        "price":54.21,
-        "rating":"Two",
-        "stock":"In stock (14 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/e6\/dc\/e6dcc8f75214eb14edc1ce09c98f3d71.jpg",
-        "local_image_path":"images\/The Last Mile (Amos Decker #2).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-last-mile-amos-decker-2_754\/index.html"
-    },
-    {
-        "title":"The Murder of Roger Ackroyd (Hercule Poirot #4)",
-        "category":"Mystery",
-        "price":44.1,
+        "title":"Full Moon over Noah\u2019s Ark: An Odyssey to Mount Ararat and Beyond",
+        "category":"Travel",
+        "price":49.43,
         "rating":"Four",
         "stock":"In stock (15 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/86\/38\/8638ba095b3b32e0abdef170e7bc4fd6.jpg",
-        "local_image_path":"images\/The Murder of Roger Ackroyd (Hercule Poirot #4).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-murder-of-roger-ackroyd-hercule-poirot-4_852\/index.html"
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/fe\/8a\/fe8af6ceec7718986380c0fde9b3b34f.jpg",
+        "local_image_path":"images\/Full Moon over Noah\u2019s Ark_ An Odyssey to Mount Ararat and Beyond.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811\/index.html"
     },
     {
-        "title":"Tastes Like Fear (DI Marnie Rome #3)",
-        "category":"Mystery",
-        "price":10.69,
-        "rating":"One",
-        "stock":"In stock (14 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/74\/9b\/749bca168778cf35fdb2441a9d6b403f.jpg",
-        "local_image_path":"images\/Tastes Like Fear (DI Marnie Rome #3).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/tastes-like-fear-di-marnie-rome-3_742\/index.html"
+        "title":"It's Only the Himalayas",
+        "category":"Travel",
+        "price":45.17,
+        "rating":"Two",
+        "stock":"In stock (19 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/6d\/41\/6d418a73cc7d4ecfd75ca11d854041db.jpg",
+        "local_image_path":"images\/It's Only the Himalayas.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/its-only-the-himalayas_981\/index.html"
     },
     {
-        "title":"The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1)",
-        "category":"Mystery",
-        "price":52.3,
-        "rating":"Five",
-        "stock":"In stock (7 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/38\/a4\/38a44ac4f642f4717d865c81ec594529.jpg",
-        "local_image_path":"images\/The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-bachelor-girls-guide-to-murder-herringford-and-watts-mysteries-1_491\/index.html"
-    },
-    {
-        "title":"That Darkness (Gardiner and Renner #1)",
-        "category":"Mystery",
-        "price":13.92,
-        "rating":"One",
-        "stock":"In stock (14 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/23\/b8\/23b81994234ac127d701db1531a08e48.jpg",
-        "local_image_path":"images\/That Darkness (Gardiner and Renner #1).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/that-darkness-gardiner-and-renner-1_743\/index.html"
-    },
-    {
-        "title":"Poisonous (Max Revere Novels #3)",
-        "category":"Mystery",
-        "price":26.8,
+        "title":"Under the Tuscan Sun",
+        "category":"Travel",
+        "price":37.33,
         "rating":"Three",
-        "stock":"In stock (12 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/8d\/52\/8d52227d29e03695ef755620078b7815.jpg",
-        "local_image_path":"images\/Poisonous (Max Revere Novels #3).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/poisonous-max-revere-novels-3_627\/index.html"
+        "stock":"In stock (7 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/45\/21\/4521c581ba727f5c835e34860cbf53e5.jpg",
+        "local_image_path":"images\/Under the Tuscan Sun.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/under-the-tuscan-sun_504\/index.html"
     },
     {
-        "title":"Vampire Knight, Vol. 1 (Vampire Knight #1)",
-        "category":"Paranormal",
-        "price":15.4,
+        "title":"The Great Railway Bazaar",
+        "category":"Travel",
+        "price":30.54,
         "rating":"One",
+        "stock":"In stock (6 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/d5\/82\/d582f6b0261c2842330e893962276295.jpg",
+        "local_image_path":"images\/The Great Railway Bazaar.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-great-railway-bazaar_446\/index.html"
+    },
+    {
+        "title":"A Summer In Europe",
+        "category":"Travel",
+        "price":44.34,
+        "rating":"Two",
+        "stock":"In stock (7 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/6c\/e3\/6ce3003931701c7a3fd5354917538ea9.jpg",
+        "local_image_path":"images\/A Summer In Europe.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/a-summer-in-europe_458\/index.html"
+    },
+    {
+        "title":"The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2)",
+        "category":"Travel",
+        "price":23.21,
+        "rating":"One",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/26\/f5\/26f5d20239a45046e756c6d09611b3ea.jpg",
+        "local_image_path":"images\/The Road to Little Dribbling_ Adventures of an American in Britain (Notes From a Small Island #2).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277\/index.html"
+    },
+    {
+        "title":"Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel",
+        "category":"Travel",
+        "price":36.94,
+        "rating":"Two",
+        "stock":"In stock (8 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/ca\/30\/ca30b1afe1e76ce7ba1db8176d398e53.jpg",
+        "local_image_path":"images\/Vagabonding_ An Uncommon Guide to the Art of Long-Term World Travel.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552\/index.html"
+    },
+    {
+        "title":"See America: A Celebration of Our National Parks & Treasured Sites",
+        "category":"Travel",
+        "price":48.87,
+        "rating":"Three",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/c7\/1a\/c71a85dbf8c2dbc75cb271026618477c.jpg",
+        "local_image_path":"images\/See America_ A Celebration of Our National Parks & Treasured Sites.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/see-america-a-celebration-of-our-national-parks-treasured-sites_732\/index.html"
+    },
+    {
+        "title":"A Year in Provence (Provence #1)",
+        "category":"Travel",
+        "price":56.88,
+        "rating":"Four",
+        "stock":"In stock (6 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/8b\/81\/8b81cd9b2c8f89a12099a80bed1c4911.jpg",
+        "local_image_path":"images\/A Year in Provence (Provence #1).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/a-year-in-provence-provence-1_421\/index.html"
+    },
+    {
+        "title":"Choosing Our Religion: The Spiritual Lives of America's Nones",
+        "category":"Religion",
+        "price":28.42,
+        "rating":"Four",
         "stock":"In stock (1 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/39\/82\/39826643a2e100f9e763079d7d5867f4.jpg",
-        "local_image_path":"images\/Vampire Knight, Vol. 1 (Vampire Knight #1).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/vampire-knight-vol-1-vampire-knight-1_93\/index.html"
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/e9\/8a\/e98a7adb82052fb13418a43291b8f0d4.jpg",
+        "local_image_path":"images\/Choosing Our Religion_ The Spiritual Lives of America's Nones.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/choosing-our-religion-the-spiritual-lives-of-americas-nones_14\/index.html"
+    },
+    {
+        "title":"You Are What You Love: The Spiritual Power of Habit",
+        "category":"Religion",
+        "price":21.87,
+        "rating":"Four",
+        "stock":"In stock (15 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/52\/9b\/529bf0d806ae2ab02bf23da4326b24c3.jpg",
+        "local_image_path":"images\/You Are What You Love_ The Spiritual Power of Habit.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/you-are-what-you-love-the-spiritual-power-of-habit_872\/index.html"
+    },
+    {
+        "title":"God: The Most Unpleasant Character in All Fiction",
+        "category":"Religion",
+        "price":30.03,
+        "rating":"Five",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/41\/d8\/41d8915a712c2a56f1c5182c11445551.jpg",
+        "local_image_path":"images\/God_ The Most Unpleasant Character in All Fiction.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/god-the-most-unpleasant-character-in-all-fiction_697\/index.html"
+    },
+    {
+        "title":"The Book of Mormon",
+        "category":"Religion",
+        "price":24.57,
+        "rating":"Three",
+        "stock":"In stock (9 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/d7\/c8\/d7c885771d5e843cc2db6b0e5183c0c5.jpg",
+        "local_image_path":"images\/The Book of Mormon.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-book-of-mormon_571\/index.html"
+    },
+    {
+        "title":"The Bhagavad Gita",
+        "category":"Religion",
+        "price":57.49,
+        "rating":"Three",
+        "stock":"In stock (1 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/13\/27\/13270087ac5cba3e999166a64991187a.jpg",
+        "local_image_path":"images\/The Bhagavad Gita.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-bhagavad-gita_60\/index.html"
+    },
+    {
+        "title":"A History of God: The 4,000-Year Quest of Judaism, Christianity, and Islam",
+        "category":"Religion",
+        "price":27.62,
+        "rating":"One",
+        "stock":"In stock (4 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/fd\/99\/fd996fdccb07aa8759f1388a0dea343a.jpg",
+        "local_image_path":"images\/A History of God_ The 4,000-Year Quest of Judaism, Christianity, and Islam.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/a-history-of-god-the-4000-year-quest-of-judaism-christianity-and-islam_310\/index.html"
+    },
+    {
+        "title":"Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",
+        "category":"Religion",
+        "price":37.97,
+        "rating":"Two",
+        "stock":"In stock (16 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/a7\/9c\/a79cac7aec3816fb754c1aedd2e82986.jpg",
+        "local_image_path":"images\/Don't Be a Jerk_ And Other Practical Advice from Dogen, Japan's Greatest Zen Master.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/dont-be-a-jerk-and-other-practical-advice-from-dogen-japans-greatest-zen-master_890\/index.html"
     }
 ]

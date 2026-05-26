@@ -17,8 +17,28 @@ sys.path.append(
     )
 )
 
-from scraper.scraper import run_scraper
+# ---------------------------------------------------
+# IMPORTS
+# ---------------------------------------------------
 
+from config.settings import (
+    REQUEST_DELAY
+)
+
+from scraper.main_scraper import (
+    run_scraper
+)
+
+from scraper.exporter import (
+    export_csv,
+    export_json
+)
+
+from utils.logger import logger
+
+from utils.helpers import (
+    shorten_text
+)
 
 # ---------------------------------------------------
 # PAGE CONFIG
@@ -42,7 +62,7 @@ st.title("📚 Interactive Books Scraper")
 st.write(
     """
     Scrape books dynamically using:
-    
+
     - Selenium
     - BeautifulSoup
     - Streamlit
@@ -152,6 +172,7 @@ select_all = st.sidebar.checkbox(
 )
 
 if select_all:
+
     selected_categories = categories
 
 # ---------------------------------------------------
@@ -192,6 +213,24 @@ headless_mode = st.sidebar.checkbox(
 )
 
 # ---------------------------------------------------
+# ACTIVE SETTINGS
+# ---------------------------------------------------
+
+st.sidebar.markdown("---")
+
+st.sidebar.subheader(
+    "⚙️ Active Configuration"
+)
+
+st.sidebar.write(
+    f"Request Delay: {REQUEST_DELAY}s"
+)
+
+st.sidebar.write(
+    f"Headless Mode: {headless_mode}"
+)
+
+# ---------------------------------------------------
 # SCRAPE BUTTON
 # ---------------------------------------------------
 
@@ -221,7 +260,7 @@ st.sidebar.info(
 # MAIN AREA
 # ---------------------------------------------------
 
-st.subheader("📌 Selected Categories")
+st.subheader("📚 Selected Categories")
 
 if selected_categories:
 
@@ -246,6 +285,10 @@ if scrape_button:
         )
 
     else:
+
+        logger.info(
+            "Scraping started."
+        )
 
         # ---------------------------------------------
         # TIMER START
@@ -321,11 +364,19 @@ if scrape_button:
 
         if df.empty:
 
+            logger.error(
+                "No data scraped."
+            )
+
             st.error(
                 "No data scraped."
             )
 
             st.stop()
+
+        logger.info(
+            f"Scraping completed. Books: {len(df)}"
+        )
 
         # ---------------------------------------------
         # SUCCESS MESSAGE
@@ -361,41 +412,13 @@ if scrape_button:
         )
 
         # ---------------------------------------------
-        # SAVE EXPORTS
-        # ---------------------------------------------
-
-        os.makedirs(
-            "exports",
-            exist_ok=True
-        )
-
-        csv_path = (
-            "exports/books_data.csv"
-        )
-
-        json_path = (
-            "exports/books_data.json"
-        )
-
-        df.to_csv(
-            csv_path,
-            index=False
-        )
-
-        df.to_json(
-            json_path,
-            orient="records",
-            indent=4
-        )
-
-        # ---------------------------------------------
         # DATA PREVIEW
         # ---------------------------------------------
 
         st.markdown("---")
 
         st.subheader(
-            "📊 Scraped Books Preview"
+            "📖 Scraped Books Preview"
         )
 
         st.dataframe(
@@ -413,56 +436,6 @@ if scrape_button:
 
         st.write(
             f"### Total Books Scraped: {len(df)}"
-        )
-
-        # ---------------------------------------------
-        # CATEGORY ANALYTICS
-        # ---------------------------------------------
-
-        st.markdown("---")
-
-        st.subheader(
-            "📚 Books Per Category"
-        )
-
-        category_counts = (
-            df["category"]
-            .value_counts()
-        )
-
-        st.bar_chart(category_counts)
-
-        # ---------------------------------------------
-        # PRICE ANALYTICS
-        # ---------------------------------------------
-
-        st.markdown("---")
-
-        st.subheader(
-            "💰 Price Statistics"
-        )
-
-        col1, col2, col3 = st.columns(3)
-
-        col1.metric(
-
-            "Average Price",
-
-            f"£{round(df['price'].mean(), 2)}"
-        )
-
-        col2.metric(
-
-            "Maximum Price",
-
-            f"£{round(df['price'].max(), 2)}"
-        )
-
-        col3.metric(
-
-            "Minimum Price",
-
-            f"£{round(df['price'].min(), 2)}"
         )
 
         # ---------------------------------------------
@@ -493,7 +466,11 @@ if scrape_button:
                 )
 
                 st.caption(
-                    row["title"][:30]
+
+                    shorten_text(
+                        row["title"],
+                        30
+                    )
                 )
 
         # ---------------------------------------------
@@ -506,24 +483,49 @@ if scrape_button:
             "⬇️ Download Data"
         )
 
-        csv = df.to_csv(
-            index=False
-        ).encode("utf-8")
+        logger.info(
+            "Exporting files..."
+        )
+
+        # ---------------------------------------------
+        # EXPORT FILES
+        # ---------------------------------------------
+
+        csv_path = export_csv(df)
+
+        json_path = export_json(df)
+
+        # ---------------------------------------------
+        # READ FILE CONTENT
+        # ---------------------------------------------
+
+        with open(
+            csv_path,
+            "rb"
+        ) as file:
+
+            csv_data = file.read()
+
+        with open(
+            json_path,
+            "rb"
+        ) as file:
+
+            json_data = file.read()
+
+        # ---------------------------------------------
+        # DOWNLOAD BUTTONS
+        # ---------------------------------------------
 
         st.download_button(
 
             label="Download CSV",
 
-            data=csv,
+            data=csv_data,
 
             file_name="books_data.csv",
 
             mime="text/csv"
-        )
-
-        json_data = df.to_json(
-            orient="records",
-            indent=4
         )
 
         st.download_button(
@@ -535,6 +537,10 @@ if scrape_button:
             file_name="books_data.json",
 
             mime="application/json"
+        )
+
+        logger.info(
+            "Files exported successfully."
         )
 
         # ---------------------------------------------
