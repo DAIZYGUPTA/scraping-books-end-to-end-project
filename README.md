@@ -52,6 +52,14 @@ The analytics dashboard provides:
 
 ---
 
+## 🎥 Project Demo
+
+Watch the full demo here:
+
+https://www.youtube.com/watch?v=i_n9qnIcgNY
+
+---
+
 ##  Professional Architecture
 
 Project follows modular architecture:
