@@ -555,12 +555,17 @@ if scrape_button:
 
             st.write(df)
 
+
 # ---------------------------------------------------
 # FOOTER
 # ---------------------------------------------------
 
 st.markdown("---")
 
-st.caption(
-    "Built by DAIZY GUPTA"
-)
+st.markdown("""
+<div style='text-align:center; padding-top:8px;'>
+    <span style='font-size:15px; color:#E5E5E5; font-weight:600;'>
+        Built by <span style='color:#4FC3F7;'>DAIZY GUPTA</span>
+    </span>
+</div>
+""", unsafe_allow_html=True)

@@ -176,8 +176,12 @@ for item in future_features:
 # FOOTER
 # ---------------------------------------------------
 
-st.markdown("---")
 
-st.caption(
-    "Built using Python and Streamlit"
-)
+st.markdown("""
+<div style='text-align:center; padding:12px;'>
+    <p style='font-size:18px; font-weight:600; color:white;'>
+         Built using Python & Streamlit by 
+        <span style='color:#00BFFF;'>DAIZY GUPTA</span>
+    </p>
+</div>
+""", unsafe_allow_html=True)

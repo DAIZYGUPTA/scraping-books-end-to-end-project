@@ -1,15 +1,5 @@
 [
     {
-        "title":"1,000 Places to See Before You Die",
-        "category":"Travel",
-        "price":26.08,
-        "rating":"Five",
-        "stock":"In stock (1 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/9e\/10\/9e106f81f65b293e488718a4f54a6a3f.jpg",
-        "local_image_path":"images\/1,000 Places to See Before You Die.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/1000-places-to-see-before-you-die_1\/index.html"
-    },
-    {
         "title":"Neither Here nor There: Travels in Europe",
         "category":"Travel",
         "price":38.95,
@@ -18,66 +8,6 @@
         "image_url":"https:\/\/books.toscrape.com\/media\/cache\/c9\/9a\/c99a7a05537cd842eb4db83d537e3a4d.jpg",
         "local_image_path":"images\/Neither Here nor There_ Travels in Europe.jpg",
         "product_url":"https:\/\/books.toscrape.com\/catalogue\/neither-here-nor-there-travels-in-europe_198\/index.html"
-    },
-    {
-        "title":"Full Moon over Noah\u2019s Ark: An Odyssey to Mount Ararat and Beyond",
-        "category":"Travel",
-        "price":49.43,
-        "rating":"Four",
-        "stock":"In stock (15 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/fe\/8a\/fe8af6ceec7718986380c0fde9b3b34f.jpg",
-        "local_image_path":"images\/Full Moon over Noah\u2019s Ark_ An Odyssey to Mount Ararat and Beyond.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811\/index.html"
-    },
-    {
-        "title":"It's Only the Himalayas",
-        "category":"Travel",
-        "price":45.17,
-        "rating":"Two",
-        "stock":"In stock (19 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/6d\/41\/6d418a73cc7d4ecfd75ca11d854041db.jpg",
-        "local_image_path":"images\/It's Only the Himalayas.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/its-only-the-himalayas_981\/index.html"
-    },
-    {
-        "title":"Under the Tuscan Sun",
-        "category":"Travel",
-        "price":37.33,
-        "rating":"Three",
-        "stock":"In stock (7 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/45\/21\/4521c581ba727f5c835e34860cbf53e5.jpg",
-        "local_image_path":"images\/Under the Tuscan Sun.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/under-the-tuscan-sun_504\/index.html"
-    },
-    {
-        "title":"The Great Railway Bazaar",
-        "category":"Travel",
-        "price":30.54,
-        "rating":"One",
-        "stock":"In stock (6 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/d5\/82\/d582f6b0261c2842330e893962276295.jpg",
-        "local_image_path":"images\/The Great Railway Bazaar.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-great-railway-bazaar_446\/index.html"
-    },
-    {
-        "title":"A Summer In Europe",
-        "category":"Travel",
-        "price":44.34,
-        "rating":"Two",
-        "stock":"In stock (7 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/6c\/e3\/6ce3003931701c7a3fd5354917538ea9.jpg",
-        "local_image_path":"images\/A Summer In Europe.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/a-summer-in-europe_458\/index.html"
-    },
-    {
-        "title":"The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2)",
-        "category":"Travel",
-        "price":23.21,
-        "rating":"One",
-        "stock":"In stock (3 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/26\/f5\/26f5d20239a45046e756c6d09611b3ea.jpg",
-        "local_image_path":"images\/The Road to Little Dribbling_ Adventures of an American in Britain (Notes From a Small Island #2).jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277\/index.html"
     },
     {
         "title":"Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel",
@@ -90,16 +20,6 @@
         "product_url":"https:\/\/books.toscrape.com\/catalogue\/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552\/index.html"
     },
     {
-        "title":"See America: A Celebration of Our National Parks & Treasured Sites",
-        "category":"Travel",
-        "price":48.87,
-        "rating":"Three",
-        "stock":"In stock (14 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/c7\/1a\/c71a85dbf8c2dbc75cb271026618477c.jpg",
-        "local_image_path":"images\/See America_ A Celebration of Our National Parks & Treasured Sites.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/see-america-a-celebration-of-our-national-parks-treasured-sites_732\/index.html"
-    },
-    {
         "title":"A Year in Provence (Provence #1)",
         "category":"Travel",
         "price":56.88,
@@ -110,73 +30,783 @@
         "product_url":"https:\/\/books.toscrape.com\/catalogue\/a-year-in-provence-provence-1_421\/index.html"
     },
     {
-        "title":"Choosing Our Religion: The Spiritual Lives of America's Nones",
-        "category":"Religion",
-        "price":28.42,
-        "rating":"Four",
+        "title":"1,000 Places to See Before You Die",
+        "category":"Travel",
+        "price":26.08,
+        "rating":"Five",
         "stock":"In stock (1 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/e9\/8a\/e98a7adb82052fb13418a43291b8f0d4.jpg",
-        "local_image_path":"images\/Choosing Our Religion_ The Spiritual Lives of America's Nones.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/choosing-our-religion-the-spiritual-lives-of-americas-nones_14\/index.html"
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/9e\/10\/9e106f81f65b293e488718a4f54a6a3f.jpg",
+        "local_image_path":"images\/1,000 Places to See Before You Die.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/1000-places-to-see-before-you-die_1\/index.html"
     },
     {
-        "title":"You Are What You Love: The Spiritual Power of Habit",
-        "category":"Religion",
-        "price":21.87,
+        "title":"The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2)",
+        "category":"Travel",
+        "price":23.21,
+        "rating":"One",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/26\/f5\/26f5d20239a45046e756c6d09611b3ea.jpg",
+        "local_image_path":"images\/The Road to Little Dribbling_ Adventures of an American in Britain (Notes From a Small Island #2).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277\/index.html"
+    },
+    {
+        "title":"The Great Railway Bazaar",
+        "category":"Travel",
+        "price":30.54,
+        "rating":"One",
+        "stock":"In stock (6 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/d5\/82\/d582f6b0261c2842330e893962276295.jpg",
+        "local_image_path":"images\/The Great Railway Bazaar.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-great-railway-bazaar_446\/index.html"
+    },
+    {
+        "title":"It's Only the Himalayas",
+        "category":"Travel",
+        "price":45.17,
+        "rating":"Two",
+        "stock":"In stock (19 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/6d\/41\/6d418a73cc7d4ecfd75ca11d854041db.jpg",
+        "local_image_path":"images\/It's Only the Himalayas.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/its-only-the-himalayas_981\/index.html"
+    },
+    {
+        "title":"See America: A Celebration of Our National Parks & Treasured Sites",
+        "category":"Travel",
+        "price":48.87,
+        "rating":"Three",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/c7\/1a\/c71a85dbf8c2dbc75cb271026618477c.jpg",
+        "local_image_path":"images\/See America_ A Celebration of Our National Parks & Treasured Sites.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/see-america-a-celebration-of-our-national-parks-treasured-sites_732\/index.html"
+    },
+    {
+        "title":"Full Moon over Noah\u2019s Ark: An Odyssey to Mount Ararat and Beyond",
+        "category":"Travel",
+        "price":49.43,
         "rating":"Four",
         "stock":"In stock (15 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/52\/9b\/529bf0d806ae2ab02bf23da4326b24c3.jpg",
-        "local_image_path":"images\/You Are What You Love_ The Spiritual Power of Habit.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/you-are-what-you-love-the-spiritual-power-of-habit_872\/index.html"
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/fe\/8a\/fe8af6ceec7718986380c0fde9b3b34f.jpg",
+        "local_image_path":"images\/Full Moon over Noah\u2019s Ark_ An Odyssey to Mount Ararat and Beyond.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811\/index.html"
     },
     {
-        "title":"God: The Most Unpleasant Character in All Fiction",
-        "category":"Religion",
-        "price":30.03,
+        "title":"Under the Tuscan Sun",
+        "category":"Travel",
+        "price":37.33,
+        "rating":"Three",
+        "stock":"In stock (7 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/45\/21\/4521c581ba727f5c835e34860cbf53e5.jpg",
+        "local_image_path":"images\/Under the Tuscan Sun.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/under-the-tuscan-sun_504\/index.html"
+    },
+    {
+        "title":"A Summer In Europe",
+        "category":"Travel",
+        "price":44.34,
+        "rating":"Two",
+        "stock":"In stock (7 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/6c\/e3\/6ce3003931701c7a3fd5354917538ea9.jpg",
+        "local_image_path":"images\/A Summer In Europe.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/a-summer-in-europe_458\/index.html"
+    },
+    {
+        "title":"The Stranger",
+        "category":"Philosophy",
+        "price":17.44,
+        "rating":"Four",
+        "stock":"In stock (15 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/c8\/1a\/c81aea97de1daaa0081d96f8564c204c.jpg",
+        "local_image_path":"images\/The Stranger.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-stranger_861\/index.html"
+    },
+    {
+        "title":"Proofs of God: Classical Arguments from Tertullian to Barth",
+        "category":"Philosophy",
+        "price":54.21,
+        "rating":"One",
+        "stock":"In stock (8 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/f6\/cb\/f6cb2300a1235a344f1c11b2be9a605d.jpg",
+        "local_image_path":"images\/Proofs of God_ Classical Arguments from Tertullian to Barth.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/proofs-of-god-classical-arguments-from-tertullian-to-barth_538\/index.html"
+    },
+    {
+        "title":"Beyond Good and Evil",
+        "category":"Philosophy",
+        "price":43.38,
+        "rating":"One",
+        "stock":"In stock (1 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/d1\/7f\/d17f326e3fcaf84c37d6d51e3470bcc6.jpg",
+        "local_image_path":"images\/Beyond Good and Evil.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/beyond-good-and-evil_6\/index.html"
+    },
+    {
+        "title":"At The Existentialist Caf\u00e9: Freedom, Being, and apricot cocktails with: Jean-Paul Sartre, Simone de Beauvoir, Albert Camus, Martin Heidegger, Edmund Husserl, Karl Jaspers, Maurice Merleau-Ponty and others",
+        "category":"Philosophy",
+        "price":29.93,
+        "rating":"Five",
+        "stock":"In stock (7 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/ce\/da\/ceda6d577d0609261f997bd99872013b.jpg",
+        "local_image_path":null,
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/at-the-existentialist-cafe-freedom-being-and-apricot-cocktails-with-jean-paul-sartre-simone-de-beauvoir-albert-camus-martin-heidegger-edmund-husserl-karl-jaspers-maurice-merleau-ponty-and-others_459\/index.html"
+    },
+    {
+        "title":"Kierkegaard: A Christian Missionary to Christians",
+        "category":"Philosophy",
+        "price":47.13,
+        "rating":"One",
+        "stock":"In stock (8 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/bf\/90\/bf90ad2c3cab628096db8fca010797b4.jpg",
+        "local_image_path":"images\/Kierkegaard_ A Christian Missionary to Christians.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/kierkegaard-a-christian-missionary-to-christians_527\/index.html"
+    },
+    {
+        "title":"Critique of Pure Reason",
+        "category":"Philosophy",
+        "price":20.75,
+        "rating":"One",
+        "stock":"In stock (5 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/3b\/28\/3b28ec3663a81d36272a08e5a49644f2.jpg",
+        "local_image_path":"images\/Critique of Pure Reason.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/critique-of-pure-reason_366\/index.html"
+    },
+    {
+        "title":"The Nicomachean Ethics",
+        "category":"Philosophy",
+        "price":36.34,
+        "rating":"One",
+        "stock":"In stock (1 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/16\/f4\/16f4518319f7dcadc23d020279f78545.jpg",
+        "local_image_path":"images\/The Nicomachean Ethics.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-nicomachean-ethics_75\/index.html"
+    },
+    {
+        "title":"The Death of Humanity: and the Case for Life",
+        "category":"Philosophy",
+        "price":58.11,
+        "rating":"Four",
+        "stock":"In stock (16 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/3f\/f6\/3ff6fe5d0c5ca7ab2ed8b5971e299caa.jpg",
+        "local_image_path":"images\/The Death of Humanity_ and the Case for Life.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-death-of-humanity-and-the-case-for-life_932\/index.html"
+    },
+    {
+        "title":"Sophie's World",
+        "category":"Philosophy",
+        "price":15.94,
+        "rating":"Five",
+        "stock":"In stock (18 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/d7\/39\/d73914232130fdf90d66f02fd9798f2b.jpg",
+        "local_image_path":"images\/Sophie's World.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/sophies-world_966\/index.html"
+    },
+    {
+        "title":"Run, Spot, Run: The Ethics of Keeping Pets",
+        "category":"Philosophy",
+        "price":20.02,
+        "rating":"One",
+        "stock":"In stock (2 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/8c\/bf\/8cbf4667b5798cb8195f1e126ddd6a5c.jpg",
+        "local_image_path":"images\/Run, Spot, Run_ The Ethics of Keeping Pets.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/run-spot-run-the-ethics-of-keeping-pets_106\/index.html"
+    },
+    {
+        "title":"Meditations",
+        "category":"Philosophy",
+        "price":25.89,
+        "rating":"Two",
+        "stock":"In stock (1 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/90\/f7\/90f79652caecac36bc97bf7b769c8fc4.jpg",
+        "local_image_path":"images\/Meditations.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/meditations_33\/index.html"
+    },
+    {
+        "title":"The Book of Basketball: The NBA According to The Sports Guy",
+        "category":"Sports and Games",
+        "price":44.84,
+        "rating":"Five",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/73\/bb\/73bbe0a70806f8a732b9a7a7a343c5ec.jpg",
+        "local_image_path":"images\/The Book of Basketball_ The NBA According to The Sports Guy.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-book-of-basketball-the-nba-according-to-the-sports-guy_232\/index.html"
+    },
+    {
+        "title":"Icing (Aces Hockey #2)",
+        "category":"Sports and Games",
+        "price":40.44,
+        "rating":"Four",
+        "stock":"In stock (1 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/bf\/31\/bf31c4b40f6b2622330155fb9113a3bb.jpg",
+        "local_image_path":"images\/Icing (Aces Hockey #2).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/icing-aces-hockey-2_25\/index.html"
+    },
+    {
+        "title":"Settling the Score (The Summer Games #1)",
+        "category":"Sports and Games",
+        "price":44.91,
+        "rating":"Two",
+        "stock":"In stock (1 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/95\/c4\/95c41c1765b517d6240bd674a02676b1.jpg",
+        "local_image_path":"images\/Settling the Score (The Summer Games #1).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/settling-the-score-the-summer-games-1_50\/index.html"
+    },
+    {
+        "title":"Sugar Rush (Offensive Line #2)",
+        "category":"Sports and Games",
+        "price":24.42,
+        "rating":"One",
+        "stock":"In stock (2 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/10\/65\/106598cd8f3437c26a92cbda0a5a08bb.jpg",
+        "local_image_path":"images\/Sugar Rush (Offensive Line #2).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/sugar-rush-offensive-line-2_108\/index.html"
+    },
+    {
+        "title":"Friday Night Lights: A Town, a Team, and a Dream",
+        "category":"Sports and Games",
+        "price":51.22,
+        "rating":"Three",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/89\/e8\/89e87f1e98993377949855563aa1f982.jpg",
+        "local_image_path":"images\/Friday Night Lights_ A Town, a Team, and a Dream.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/friday-night-lights-a-town-a-team-and-a-dream_158\/index.html"
+    },
+    {
+        "title":"The New Drawing on the Right Side of the Brain",
+        "category":"Art",
+        "price":43.02,
+        "rating":"Three",
+        "stock":"In stock (8 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/0a\/8f\/0a8f6461714ec9868dea0d37c5da5a81.jpg",
+        "local_image_path":"images\/The New Drawing on the Right Side of the Brain.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-new-drawing-on-the-right-side-of-the-brain_550\/index.html"
+    },
+    {
+        "title":"The Story of Art",
+        "category":"Art",
+        "price":41.14,
+        "rating":"Four",
+        "stock":"In stock (7 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/7a\/e9\/7ae92da23efc2f0f4633f9d2cde370f3.jpg",
+        "local_image_path":"images\/The Story of Art.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-story-of-art_500\/index.html"
+    },
+    {
+        "title":"Art and Fear: Observations on the Perils (and Rewards) of Artmaking",
+        "category":"Art",
+        "price":48.63,
+        "rating":"Four",
+        "stock":"In stock (9 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/87\/82\/87822798b42545d589822bc712dc38a6.jpg",
+        "local_image_path":"images\/Art and Fear_ Observations on the Perils (and Rewards) of Artmaking.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/art-and-fear-observations-on-the-perils-and-rewards-of-artmaking_559\/index.html"
+    },
+    {
+        "title":"History of Beauty",
+        "category":"Art",
+        "price":10.29,
+        "rating":"Four",
+        "stock":"In stock (8 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/cb\/74\/cb74d2953d5249143c3c2e3c281daf6f.jpg",
+        "local_image_path":"images\/History of Beauty.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/history-of-beauty_521\/index.html"
+    },
+    {
+        "title":"The Art Book",
+        "category":"Art",
+        "price":32.34,
+        "rating":"Two",
+        "stock":"In stock (7 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/76\/90\/76904c101329aa50b6653f399318970b.jpg",
+        "local_image_path":"images\/The Art Book.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-art-book_490\/index.html"
+    },
+    {
+        "title":"Wall and Piece",
+        "category":"Art",
+        "price":44.18,
+        "rating":"Four",
+        "stock":"In stock (18 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/df\/34\/df346322ddfdd3b4da0e34cad17f49dc.jpg",
+        "local_image_path":"images\/Wall and Piece.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/wall-and-piece_971\/index.html"
+    },
+    {
+        "title":"Ways of Seeing",
+        "category":"Art",
+        "price":39.51,
+        "rating":"Five",
+        "stock":"In stock (1 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/a5\/54\/a5542b7abc8673ea8254a3fe93b23e4e.jpg",
+        "local_image_path":"images\/Ways of Seeing.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/ways-of-seeing_94\/index.html"
+    },
+    {
+        "title":"Feathers: Displays of Brilliant Plumage",
+        "category":"Art",
+        "price":49.05,
+        "rating":"Three",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/0a\/d4\/0ad48326a0d2dbda145c94e1d50ef673.jpg",
+        "local_image_path":"images\/Feathers_ Displays of Brilliant Plumage.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/feathers-displays-of-brilliant-plumage_695\/index.html"
+    },
+    {
+        "title":"An Unquiet Mind: A Memoir of Moods and Madness",
+        "category":"Psychology",
+        "price":21.3,
+        "rating":"Three",
+        "stock":"In stock (6 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/e5\/65\/e56540f5e29286f3d7a1e3eb1912b61f.jpg",
+        "local_image_path":"images\/An Unquiet Mind_ A Memoir of Moods and Madness.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/an-unquiet-mind-a-memoir-of-moods-and-madness_422\/index.html"
+    },
+    {
+        "title":"The Lucifer Effect: Understanding How Good People Turn Evil",
+        "category":"Psychology",
+        "price":10.4,
+        "rating":"One",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/4b\/2a\/4b2a574e8382dcac92d046d30d2c27fc.jpg",
+        "local_image_path":"images\/The Lucifer Effect_ Understanding How Good People Turn Evil.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-lucifer-effect-understanding-how-good-people-turn-evil_758\/index.html"
+    },
+    {
+        "title":"It Didn't Start with You: How Inherited Family Trauma Shapes Who We Are and How to End the Cycle",
+        "category":"Psychology",
+        "price":56.27,
+        "rating":"Three",
+        "stock":"In stock (11 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/d3\/26\/d326484793116ccc786957d31e4fe912.jpg",
+        "local_image_path":"images\/It Didn't Start with You_ How Inherited Family Trauma Shapes Who We Are and How to End the Cycle.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/it-didnt-start-with-you-how-inherited-family-trauma-shapes-who-we-are-and-how-to-end-the-cycle_593\/index.html"
+    },
+    {
+        "title":"8 Keys to Mental Health Through Exercise",
+        "category":"Psychology",
+        "price":31.04,
+        "rating":"One",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/37\/5e\/375e0267fe12e7aa1f9f7f2bd2711ecb.jpg",
+        "local_image_path":"images\/8 Keys to Mental Health Through Exercise.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/8-keys-to-mental-health-through-exercise_114\/index.html"
+    },
+    {
+        "title":"Civilization and Its Discontents",
+        "category":"Psychology",
+        "price":59.95,
+        "rating":"Two",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/5c\/27\/5c2728296f41f2f0fb52142e35f49570.jpg",
+        "local_image_path":"images\/Civilization and Its Discontents.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/civilization-and-its-discontents_140\/index.html"
+    },
+    {
+        "title":"Thinking, Fast and Slow",
+        "category":"Psychology",
+        "price":21.14,
+        "rating":"One",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/7d\/9b\/7d9ba3173dcc0194ec63f9c77d0763cb.jpg",
+        "local_image_path":"images\/Thinking, Fast and Slow.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/thinking-fast-and-slow_289\/index.html"
+    },
+    {
+        "title":"The Golden Condom: And Other Essays on Love Lost and Found",
+        "category":"Psychology",
+        "price":39.43,
+        "rating":"One",
+        "stock":"In stock (12 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/e8\/b4\/e8b404939ad2b1cc9d896ba646919b17.jpg",
+        "local_image_path":"images\/The Golden Condom_ And Other Essays on Love Lost and Found.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-golden-condom-and-other-essays-on-love-lost-and-found_637\/index.html"
+    },
+    {
+        "title":"The 10% Entrepreneur: Live Your Startup Dream Without Quitting Your Day Job",
+        "category":"Business",
+        "price":27.55,
+        "rating":"Three",
+        "stock":"In stock (15 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/50\/4b\/504b1891508614ff9393563f69d66c95.jpg",
+        "local_image_path":"images\/The 10% Entrepreneur_ Live Your Startup Dream Without Quitting Your Day Job.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-10-entrepreneur-live-your-startup-dream-without-quitting-your-day-job_836\/index.html"
+    },
+    {
+        "title":"Born for This: How to Find the Work You Were Meant to Do",
+        "category":"Business",
+        "price":21.59,
+        "rating":"Five",
+        "stock":"In stock (11 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/9f\/e7\/9fe7f6432f216b166cb36f16130f20f6.jpg",
+        "local_image_path":"images\/Born for This_ How to Find the Work You Were Meant to Do.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/born-for-this-how-to-find-the-work-you-were-meant-to-do_588\/index.html"
+    },
+    {
+        "title":"Rich Dad, Poor Dad",
+        "category":"Business",
+        "price":51.74,
+        "rating":"One",
+        "stock":"In stock (7 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/46\/1c\/461cf454be3aac0b4cd066247c892679.jpg",
+        "local_image_path":"images\/Rich Dad, Poor Dad.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/rich-dad-poor-dad_483\/index.html"
+    },
+    {
+        "title":"The Third Wave: An Entrepreneur\u2019s Vision of the Future",
+        "category":"Business",
+        "price":12.61,
+        "rating":"Five",
+        "stock":"In stock (15 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/0f\/76\/0f76b00ea914ced1822d8ac3480c485f.jpg",
+        "local_image_path":"images\/The Third Wave_ An Entrepreneur\u2019s Vision of the Future.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-third-wave-an-entrepreneurs-vision-of-the-future_862\/index.html"
+    },
+    {
+        "title":"Made to Stick: Why Some Ideas Survive and Others Die",
+        "category":"Business",
+        "price":38.85,
         "rating":"Five",
         "stock":"In stock (14 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/41\/d8\/41d8915a712c2a56f1c5182c11445551.jpg",
-        "local_image_path":"images\/God_ The Most Unpleasant Character in All Fiction.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/god-the-most-unpleasant-character-in-all-fiction_697\/index.html"
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/1e\/3e\/1e3e1572e17ade03b21c44617fbc4d68.jpg",
+        "local_image_path":"images\/Made to Stick_ Why Some Ideas Survive and Others Die.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/made-to-stick-why-some-ideas-survive-and-others-die_715\/index.html"
     },
     {
-        "title":"The Book of Mormon",
-        "category":"Religion",
-        "price":24.57,
-        "rating":"Three",
-        "stock":"In stock (9 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/d7\/c8\/d7c885771d5e843cc2db6b0e5183c0c5.jpg",
-        "local_image_path":"images\/The Book of Mormon.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-book-of-mormon_571\/index.html"
-    },
-    {
-        "title":"The Bhagavad Gita",
-        "category":"Religion",
-        "price":57.49,
-        "rating":"Three",
-        "stock":"In stock (1 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/13\/27\/13270087ac5cba3e999166a64991187a.jpg",
-        "local_image_path":"images\/The Bhagavad Gita.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-bhagavad-gita_60\/index.html"
-    },
-    {
-        "title":"A History of God: The 4,000-Year Quest of Judaism, Christianity, and Islam",
-        "category":"Religion",
-        "price":27.62,
+        "title":"Quench Your Own Thirst: Business Lessons Learned Over a Beer or Two",
+        "category":"Business",
+        "price":43.14,
         "rating":"One",
-        "stock":"In stock (4 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/fd\/99\/fd996fdccb07aa8759f1388a0dea343a.jpg",
-        "local_image_path":"images\/A History of God_ The 4,000-Year Quest of Judaism, Christianity, and Islam.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/a-history-of-god-the-4000-year-quest-of-judaism-christianity-and-islam_310\/index.html"
+        "stock":"In stock (12 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/fe\/1a\/fe1afbd5caf79c3c957bfc5cf46f141e.jpg",
+        "local_image_path":"images\/Quench Your Own Thirst_ Business Lessons Learned Over a Beer or Two.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/quench-your-own-thirst-business-lessons-learned-over-a-beer-or-two_629\/index.html"
     },
     {
-        "title":"Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",
-        "category":"Religion",
-        "price":37.97,
+        "title":"The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses",
+        "category":"Business",
+        "price":33.92,
+        "rating":"Three",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/52\/6e\/526e9f360da288db64ca70c89cdbcaa9.jpg",
+        "local_image_path":"images\/The Lean Startup_ How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-lean-startup-how-todays-entrepreneurs-use-continuous-innovation-to-create-radically-successful-businesses_260\/index.html"
+    },
+    {
+        "title":"The Dirty Little Secrets of Getting Your Dream Job",
+        "category":"Business",
+        "price":33.34,
+        "rating":"Four",
+        "stock":"In stock (19 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/e1\/1b\/e11bea016d0ae1d7e2dd46fb3cb870b7.jpg",
+        "local_image_path":"images\/The Dirty Little Secrets of Getting Your Dream Job.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-dirty-little-secrets-of-getting-your-dream-job_994\/index.html"
+    },
+    {
+        "title":"Shoe Dog: A Memoir by the Creator of NIKE",
+        "category":"Business",
+        "price":23.99,
+        "rating":"Two",
+        "stock":"In stock (15 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/fc\/21\/fc21d144c7289e5b1cb133e01a925126.jpg",
+        "local_image_path":"images\/Shoe Dog_ A Memoir by the Creator of NIKE.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/shoe-dog-a-memoir-by-the-creator-of-nike_831\/index.html"
+    },
+    {
+        "title":"The E-Myth Revisited: Why Most Small Businesses Don't Work and What to Do About It",
+        "category":"Business",
+        "price":36.91,
+        "rating":"One",
+        "stock":"In stock (8 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/a5\/7e\/a57ef7bdbaf704fca07ab6dd125b54f9.jpg",
+        "local_image_path":"images\/The E-Myth Revisited_ Why Most Small Businesses Don't Work and What to Do About It.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-e-myth-revisited-why-most-small-businesses-dont-work-and-what-to-do-about-it_545\/index.html"
+    },
+    {
+        "title":"The Art of Startup Fundraising",
+        "category":"Business",
+        "price":21.0,
+        "rating":"Three",
+        "stock":"In stock (11 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/67\/e8\/67e81a7a82578a919a48816330836090.jpg",
+        "local_image_path":"images\/The Art of Startup Fundraising.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-art-of-startup-fundraising_606\/index.html"
+    },
+    {
+        "title":"Rework",
+        "category":"Business",
+        "price":44.88,
+        "rating":"Two",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/12\/23\/12233a9d0bf8187a988c27c6a54b3d31.jpg",
+        "local_image_path":"images\/Rework.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/rework_212\/index.html"
+    },
+    {
+        "title":"It",
+        "category":"Horror",
+        "price":25.01,
+        "rating":"Three",
+        "stock":"In stock (4 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/f9\/40\/f9409b5717cc44f29aa444d85ad26bdc.jpg",
+        "local_image_path":"images\/It.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/it_330\/index.html"
+    },
+    {
+        "title":"The Stand",
+        "category":"Horror",
+        "price":57.86,
+        "rating":"Two",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/f9\/8b\/f98bdf42af5e223bc0f6ea6bd0a48a53.jpg",
+        "local_image_path":"images\/The Stand.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-stand_282\/index.html"
+    },
+    {
+        "title":"Red Dragon (Hannibal Lecter #1)",
+        "category":"Horror",
+        "price":23.37,
+        "rating":"Three",
+        "stock":"In stock (5 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/4a\/ce\/4acec5ebebf374e7a84a5d8c74ee5752.jpg",
+        "local_image_path":"images\/Red Dragon (Hannibal Lecter #1).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/red-dragon-hannibal-lecter-1_390\/index.html"
+    },
+    {
+        "title":"'Salem's Lot",
+        "category":"Horror",
+        "price":49.56,
+        "rating":"Four",
+        "stock":"In stock (4 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/d3\/55\/d35568710e773adf06a0bc756a99f66d.jpg",
+        "local_image_path":"images\/'Salem's Lot.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/salems-lot_309\/index.html"
+    },
+    {
+        "title":"The Girl with All the Gifts",
+        "category":"Horror",
+        "price":49.47,
+        "rating":"Three",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/9a\/91\/9a911066cb404976bcc25dbc8817432a.jpg",
+        "local_image_path":"images\/The Girl with All the Gifts.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-girl-with-all-the-gifts_250\/index.html"
+    },
+    {
+        "title":"Misery",
+        "category":"Horror",
+        "price":34.79,
+        "rating":"Two",
+        "stock":"In stock (4 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/cc\/fb\/ccfb8bb0f63377a67fb0a39d513f6cab.jpg",
+        "local_image_path":"images\/Misery.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/misery_332\/index.html"
+    },
+    {
+        "title":"House of Leaves",
+        "category":"Horror",
+        "price":54.89,
+        "rating":"One",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/20\/c2\/20c2ff61355569b4f84e2f847e37db25.jpg",
+        "local_image_path":"images\/House of Leaves.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/house-of-leaves_169\/index.html"
+    },
+    {
+        "title":"Night Shift (Night Shift #1-20)",
+        "category":"Horror",
+        "price":12.75,
+        "rating":"Four",
+        "stock":"In stock (4 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/b8\/84\/b8843e0c3fbadb1682b095c99eda7f7a.jpg",
+        "local_image_path":"images\/Night Shift (Night Shift #1-20).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/night-shift-night-shift-1-20_335\/index.html"
+    },
+    {
+        "title":"Security",
+        "category":"Horror",
+        "price":39.25,
         "rating":"Two",
         "stock":"In stock (16 available)",
-        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/a7\/9c\/a79cac7aec3816fb754c1aedd2e82986.jpg",
-        "local_image_path":"images\/Don't Be a Jerk_ And Other Practical Advice from Dogen, Japan's Greatest Zen Master.jpg",
-        "product_url":"https:\/\/books.toscrape.com\/catalogue\/dont-be-a-jerk-and-other-practical-advice-from-dogen-japans-greatest-zen-master_890\/index.html"
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/79\/2b\/792bdeb2cf7d8efaef0e401e5a27b4da.jpg",
+        "local_image_path":"images\/Security.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/security_925\/index.html"
+    },
+    {
+        "title":"Psycho: Sanitarium (Psycho #1.5)",
+        "category":"Horror",
+        "price":36.97,
+        "rating":"Five",
+        "stock":"In stock (12 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/91\/98\/9198cedbd37561f2aa343d3eb04ee703.jpg",
+        "local_image_path":"images\/Psycho_ Sanitarium (Psycho #1.5).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/psycho-sanitarium-psycho-15_628\/index.html"
+    },
+    {
+        "title":"Can You Keep a Secret? (Fear Street Relaunch #4)",
+        "category":"Horror",
+        "price":48.64,
+        "rating":"One",
+        "stock":"In stock (12 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/03\/83\/0383a7f9cce4ab8fa1c5db6e69b169c6.jpg",
+        "local_image_path":"images\/Can You Keep a Secret_ (Fear Street Relaunch #4).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/can-you-keep-a-secret-fear-street-relaunch-4_614\/index.html"
+    },
+    {
+        "title":"Needful Things",
+        "category":"Horror",
+        "price":47.51,
+        "rating":"Four",
+        "stock":"In stock (4 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/d2\/d8\/d2d818d6654086560072fe1d42189636.jpg",
+        "local_image_path":"images\/Needful Things.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/needful-things_334\/index.html"
+    },
+    {
+        "title":"Doctor Sleep (The Shining #2)",
+        "category":"Horror",
+        "price":40.12,
+        "rating":"Two",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/30\/05\/30053f9d8549febc67059c52fca65744.jpg",
+        "local_image_path":"images\/Doctor Sleep (The Shining #2).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/doctor-sleep-the-shining-2_686\/index.html"
+    },
+    {
+        "title":"Pet Sematary",
+        "category":"Horror",
+        "price":10.56,
+        "rating":"Three",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/99\/ef\/99ef2f3987ee016bdd120a4579ef98f5.jpg",
+        "local_image_path":"images\/Pet Sematary.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/pet-sematary_726\/index.html"
+    },
+    {
+        "title":"Dracula the Un-Dead",
+        "category":"Horror",
+        "price":35.63,
+        "rating":"Five",
+        "stock":"In stock (5 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/b1\/f2\/b1f25fa4623b3ee2db6fb6d6e27c6fb5.jpg",
+        "local_image_path":"images\/Dracula the Un-Dead.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/dracula-the-un-dead_370\/index.html"
+    },
+    {
+        "title":"Follow You Home",
+        "category":"Horror",
+        "price":21.36,
+        "rating":"One",
+        "stock":"In stock (15 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/bb\/c0\/bbc0bdad3ad7f390017ea66bb7019579.jpg",
+        "local_image_path":"images\/Follow You Home.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/follow-you-home_809\/index.html"
+    },
+    {
+        "title":"The Loney",
+        "category":"Horror",
+        "price":23.4,
+        "rating":"One",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/84\/cc\/84cc7f93a8c6c766a6297a23227e68e8.jpg",
+        "local_image_path":"images\/The Loney.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-loney_756\/index.html"
+    },
+    {
+        "title":"Naked",
+        "category":"Humor",
+        "price":31.69,
+        "rating":"Three",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/80\/2b\/802b92421a7314b0a6afef8a9754cf5c.jpg",
+        "local_image_path":"images\/Naked.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/naked_197\/index.html"
+    },
+    {
+        "title":"Holidays on Ice",
+        "category":"Humor",
+        "price":51.07,
+        "rating":"Two",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/57\/4c\/574cbab555bb7d21e50b20267383e45d.jpg",
+        "local_image_path":"images\/Holidays on Ice.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/holidays-on-ice_167\/index.html"
+    },
+    {
+        "title":"When You Are Engulfed in Flames",
+        "category":"Humor",
+        "price":30.89,
+        "rating":"Five",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/42\/1a\/421afe48509fc8cccccad804b64c58dc.jpg",
+        "local_image_path":"images\/When You Are Engulfed in Flames.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/when-you-are-engulfed-in-flames_303\/index.html"
+    },
+    {
+        "title":"Lamb: The Gospel According to Biff, Christ's Childhood Pal",
+        "category":"Humor",
+        "price":55.5,
+        "rating":"Five",
+        "stock":"In stock (3 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/c4\/69\/c469440eeffdd84ac3f4b09bd575c548.jpg",
+        "local_image_path":"images\/Lamb_ The Gospel According to Biff, Christ's Childhood Pal.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/lamb-the-gospel-according-to-biff-christs-childhood-pal_182\/index.html"
+    },
+    {
+        "title":"The Long Haul (Diary of a Wimpy Kid #9)",
+        "category":"Humor",
+        "price":44.07,
+        "rating":"One",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/b1\/e6\/b1e6c747381261cd6e60ac9d350c4bab.jpg",
+        "local_image_path":"images\/The Long Haul (Diary of a Wimpy Kid #9).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/the-long-haul-diary-of-a-wimpy-kid-9_757\/index.html"
+    },
+    {
+        "title":"Old School (Diary of a Wimpy Kid #10)",
+        "category":"Humor",
+        "price":11.83,
+        "rating":"Five",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/55\/82\/5582626cb185a8eb2914c15d5287afbd.jpg",
+        "local_image_path":"images\/Old School (Diary of a Wimpy Kid #10).jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/old-school-diary-of-a-wimpy-kid-10_723\/index.html"
+    },
+    {
+        "title":"Dress Your Family in Corduroy and Denim",
+        "category":"Humor",
+        "price":43.68,
+        "rating":"Three",
+        "stock":"In stock (9 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/9c\/2b\/9c2bdd3040938c144345a115fb906562.jpg",
+        "local_image_path":"images\/Dress Your Family in Corduroy and Denim.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/dress-your-family-in-corduroy-and-denim_562\/index.html"
+    },
+    {
+        "title":"Toddlers Are A**holes: It's Not Your Fault",
+        "category":"Humor",
+        "price":25.55,
+        "rating":"One",
+        "stock":"In stock (7 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/26\/1a\/261a092ddd76981beb23a601edf0868b.jpg",
+        "local_image_path":"images\/Toddlers Are A__holes_ It's Not Your Fault.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/toddlers-are-aholes-its-not-your-fault_503\/index.html"
+    },
+    {
+        "title":"I Know What I'm Doing -- and Other Lies I Tell Myself: Dispatches from a Life Under Construction",
+        "category":"Humor",
+        "price":25.98,
+        "rating":"Four",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/04\/ab\/04ab560690b2383512d2fdf4c6366b1e.jpg",
+        "local_image_path":"images\/I Know What I'm Doing -- and Other Lies I Tell Myself_ Dispatches from a Life Under Construction.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/i-know-what-im-doing-and-other-lies-i-tell-myself-dispatches-from-a-life-under-construction_704\/index.html"
+    },
+    {
+        "title":"Hyperbole and a Half: Unfortunate Situations, Flawed Coping Mechanisms, Mayhem, and Other Things That Happened",
+        "category":"Humor",
+        "price":14.75,
+        "rating":"Five",
+        "stock":"In stock (14 available)",
+        "image_url":"https:\/\/books.toscrape.com\/media\/cache\/25\/1d\/251df0eb9b321159b0ee348d4a9da2af.jpg",
+        "local_image_path":"images\/Hyperbole and a Half_ Unfortunate Situations, Flawed Coping Mechanisms, Mayhem, and Other Things That Happened.jpg",
+        "product_url":"https:\/\/books.toscrape.com\/catalogue\/hyperbole-and-a-half-unfortunate-situations-flawed-coping-mechanisms-mayhem-and-other-things-that-happened_702\/index.html"
     }
 ]
